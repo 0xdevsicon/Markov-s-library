@@ -1,0 +1,46 @@
+###`.gitignore` (Python & Jupyter Quant Work)
+
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+conda-env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Environment Variables & Secrets (API keys, broker creds)
+.env
+.env.*
+*.pem
+secrets.json
+
+# Large Market Data & Outputs
+data/raw/
+*.csv
+*.parquet
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.db
+*.sqlite
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+(Note: If you ever want to track a small sample .csv file despite the rule above, you can force-add it with git add -f path/to/sample.csv.)
