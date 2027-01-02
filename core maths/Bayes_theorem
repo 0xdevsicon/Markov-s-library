@@ -1,0 +1,29 @@
+# An introduction to Bayes theorem
+
+
+"""
+    Calculates the posterior probability P(A|B) using Bayes' Theorem.
+    
+    What are our parameters:
+    - prior: P(A), the initial probability of the hypothesis (e.g., disease prevalence).
+    - sensitivity: P(B|A), the true positive rate (probability of evidence given hypothesis is true).
+    - false_positive_rate: P(B|not A), probability of evidence given hypothesis is false.
+    """
+    # P(A) - prior 
+    # P(not A): Probability the hypothesis is false
+    prior_not = 1 - prior
+    
+    # P(B): Total probability of observing the evidence (Law of Total Probability)
+    evidence = (sensitivity * prior) + (false_positive_rate * prior_not)
+    
+    # P(A|B): Posterior probability
+    posterior = (sensitivity * prior) / evidence
+
+
+
+def bayes_theorem(prior, sensitivity, false_positive_rate):
+    prior_not = 1 - prior
+    evidence=(sensitivity * prior) + (false_positive_rate * prior_not)
+    posterior = (sensitivity * prior) / evidence
+    return posterior
+    
